@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Delete Book</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <!-- ✅ Navbar -->
+  <nav class="navbar">
+    <div class="navbar-logo">📚 LibraryApp</div>
+    <ul class="navbar-menu">
+      <li><a href="/index.html">Home</a></li>
+      <li><a href="/addbook.html">Add Book</a></li>
+      <li><a href="/viewallbooks.html">View All Books</a></li>
+      <li><a href="/viewbookbyid.html">View Book By ID</a></li>
+      <li><a href="/updatebook.html">Update Book</a></li>
+      <li><a href="/deletebook.html">Delete Book</a></li>
+      
+    </ul>
+  </nav>
+
+  <!-- ✅ Delete Book Form -->
+  <section class="section">
+    <h1>🗑️ Delete Book</h1>
+
+    <input type="number" id="delete-id" placeholder="Enter Book ID to Delete" required />
+    <button onclick="deleteBook()">Delete Book</button>
+
+    <p id="response" style="margin-top: 10px;"></p>
+  </section>
+
+  <!-- ✅ External JavaScript -->
+  <script src="/js/deletebook.js"></script>
+
+</body>
+</html>

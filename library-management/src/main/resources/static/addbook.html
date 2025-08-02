@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Add Book</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <!-- ✅ Navbar -->
+  <nav class="navbar">
+    <div class="navbar-logo">📚 LibraryApp</div>
+    <ul class="navbar-menu">
+      <li><a href="/index.html">Home</a></li>
+      <li><a href="/addbook.html">Add Book</a></li>
+      <li><a href="/viewallbook.html">View All Books</a></li>
+      <li><a href="/viewbookbyid.html">View Book By ID</a></li>
+      <li><a href="/updatebook.html">Update Book</a></li>
+      <li><a href="/deletebook.html">Delete Book</a></li>
+      
+    </ul>
+  </nav>
+
+  <!-- ✅ Add Book Form Section -->
+  <section class="section">
+    <h1>➕ Add Book</h1>
+
+    <form id="add-book-form">
+      <input type="text" id="title" placeholder="Enter Title" required /><br><br>
+      <input type="text" id="author" placeholder="Enter Author" required /><br><br>
+      <input type="text" id="category" placeholder="Enter Category" required /><br><br>
+      <input type="text" id="available" placeholder="Available (true/false)" required /><br><br>
+      <input type="submit" value="Add Book" />
+    </form>
+  </section>
+
+  <!-- ✅ JavaScript -->
+  <script src="/js/addbook.js"></script>
+
+</body>
+</html>

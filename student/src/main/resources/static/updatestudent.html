@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Update Student</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <!-- ✅ Navbar -->
+  <nav class="navbar">
+    <div class="navbar-logo">🎓 StudentApp</div>
+    <ul class="navbar-menu">
+      <li><a href="/index.html">Home</a></li>
+      <li><a href="/addstudent.html">Add Student</a></li>
+      <li><a href="/viewstudent.html">View Students</a></li>
+	  <li><a href="/viewstudentbyid.html">View Student By Id</a></li>
+      <li><a href="/updatestudent.html">Update Student</a></li>
+      <li><a href="/deletestudent.html">Delete Student</a></li>
+      
+    </ul>
+  </nav>
+
+  <!-- ✅ Page Content -->
+  <section class="section">
+    <h1>✏️ Update Student</h1>
+
+    <input type="number" id="id" placeholder="Enter Student ID" /><br><br>
+    <input type="text" id="name" placeholder="Enter Name" /><br><br>
+    <input type="text" id="rollNumber" placeholder="Enter Roll Number" /><br><br>
+    <input type="text" id="department" placeholder="Enter Department" /><br><br>
+    <input type="email" id="email" placeholder="Enter Email" /><br><br>
+    <input type="text" id="active" placeholder="Is Active (true/false)" /><br><br>
+
+    <button onclick="updateStudent()">Update Student</button>
+  </section>
+
+  <!-- ✅ JavaScript -->
+  <script src="/jss/updatestudent.js"></script>
+
+</body>
+</html>

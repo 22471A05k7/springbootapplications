@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>View All Students</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8f9fa;
+      padding: 10px;
+    }
+
+    h1 {
+      color: #343a40;
+    }
+
+    ul {
+      list-style-type: none;
+      padding: 0;
+    }
+
+    li {
+      background-color: #ffffff;
+      border: 1px solid #dee2e6;
+      border-radius: 4px;
+      padding: 5px;
+      margin-bottom: 5px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    }
+  </style>
+</head>
+<body>
+	<!-- ✅ Navbar -->
+	 <nav class="navbar">
+	   <div class="navbar-logo">🎓 StudentApp</div>
+	   <ul class="navbar-menu">
+	     <li><a href="/index.html">Home</a></li>
+	     <li><a href="/addstudent.html">Add Student</a></li>
+	     <li><a href="/viewstudent.html">View Students</a></li>
+		 <li><a href="/viewstudentbyid.html">View Student By Id</a></li>
+	     <li><a href="/updatestudent.html">Update Student</a></li>
+	     <li><a href="/deletestudent.html">Delete Student</a></li>
+	    
+	   </ul>
+	 </nav>
+
+  <h1>🎓 View All Students</h1>
+  <ul id="student-list">Loading students...</ul>
+
+  <script src="/jss/viewstudent.js"></script>
+
+</body>
+</html>

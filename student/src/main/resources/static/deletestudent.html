@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Delete Student</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <!-- ✅ Navbar -->
+  <nav class="navbar">
+    <div class="navbar-logo">🎓 StudentApp</div>
+    <ul class="navbar-menu">
+      <li><a href="/index.html">Home</a></li>
+      <li><a href="/addstudent.html">Add Student</a></li>
+      <li><a href="/viewstudent.html">View Students</a></li>
+	  <li><a href="/viewstudentbyid.html">View Student By Id</a></li>
+      <li><a href="/updatestudent.html">Update Student</a></li>
+      <li><a href="/deletestudent.html">Delete Student</a></li>
+      <li><a href="/about.html">About</a></li>
+    </ul>
+  </nav>
+
+  <!-- ✅ Delete Student Content -->
+  <section class="section">
+    <h1>🗑️ Delete Student</h1>
+    <input type="number" id="delete-id" placeholder="Enter Student ID to delete" /><br><br>
+    <button onclick="deleteStudent()">Delete Student</button>
+    <p id="response"></p>
+  </section>
+
+  <!-- ✅ JavaScript File -->
+  <script src="/jss/deletestudent.js"></script>
+
+</body>
+</html>

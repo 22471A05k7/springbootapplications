@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Update Book</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <!-- ✅ Navbar -->
+  <nav class="navbar">
+    <div class="navbar-logo">📚 LibraryApp</div>
+    <ul class="navbar-menu">
+      <li><a href="/index.html">Home</a></li>
+      <li><a href="/addbook.html">Add Book</a></li>
+      <li><a href="/viewallbooks.html">View All Books</a></li>
+	  <li><a href="/viewbookbyid.html">View Book By Id</a></li>
+      <li><a href="/update.html">Update Book</a></li>
+      <li><a href="/delete.html">Delete Book</a></li>
+     
+    </ul>
+  </nav>
+
+  <!-- ✅ Page Content -->
+  <section class="section">
+    <h1>✏️ Update Book</h1>
+
+    <input type="number" id="id" placeholder="Enter Book ID" /><br><br>
+    <input type="text" id="title" placeholder="Enter Book Title" /><br><br>
+    <input type="text" id="author" placeholder="Enter Book Author" /><br><br>
+    <input type="text" id="category" placeholder="Enter Book Category" /><br><br>
+    <input type="text" id="available" placeholder="Is Available (true/false)" /><br><br>
+
+    <button onclick="updateBook()">Update Book</button>
+  </section>
+
+  <!-- ✅ JavaScript -->
+  <script src="/js/update.js"></script>
+
+</body>
+</html>

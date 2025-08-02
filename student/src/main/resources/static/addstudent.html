@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Add Student</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <!-- ✅ Navbar -->
+  <nav class="navbar">
+    <div class="navbar-logo">🎓 StudentApp</div>
+    <ul class="navbar-menu">
+      <li><a href="/index.html">Home</a></li>
+      <li><a href="/addstudent.html">Add Student</a></li>
+      <li><a href="/viewstudent.html">View Students</a></li>
+	  <li><a href="/viewstudentbyid.html">View Student By Id</a></li>
+      <li><a href="/updatestudent.html">Update Student</a></li>
+      <li><a href="/deletestudent.html">Delete Student</a></li>
+      <li><a href="/about.html">About</a></li>
+    </ul>
+  </nav>
+
+  <!-- ✅ Add Student Form Section -->
+  <section class="section">
+    <h1>➕ Add Student</h1>
+
+    <form id="add-student-form">
+      <input type="text" id="name" placeholder="Enter Name" required /><br><br>
+      <input type="text" id="rollNumber" placeholder="Enter Roll Number" required /><br><br>
+      <input type="text" id="department" placeholder="Enter Department" required /><br><br>
+      <input type="email" id="email" placeholder="Enter Email" required /><br><br>
+      <input type="text" id="active" placeholder="Is Active (true/false)" required /><br><br>
+      <input type="submit" value="Add Student" />
+    </form>
+  </section>
+
+  <!-- ✅ JavaScript -->
+  <script src="/jss/addstudent.js"></script>
+
+</body>
+</html>

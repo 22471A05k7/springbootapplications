@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>View Book by ID</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <!-- ✅ Navbar Section -->
+  <nav class="navbar">
+    <div class="navbar-logo">📚 LibraryApp</div>
+    <ul class="navbar-menu">
+      <li><a href="/index.html">Home</a></li>
+      <li><a href="/addbook.html">Add Book</a></li>
+      <li><a href="/viewallbook.html">View All Books</a></li>
+	  <li><a href="/viewbookbyid.html">View Book By Id</a></li>
+      <li><a href="/update.html">Update Book</a></li>
+      <li><a href="/delete.html">Delete Book</a></li>
+      
+    </ul>
+  </nav>
+
+  <!-- ✅ View Book Content -->
+  <section class="section">
+    <h1>🔍 View Book by Book ID</h1>
+    <input type="number" id="search-id" placeholder="Enter Book ID" />
+    <button onclick="findBook()">Find</button>
+    <div id="result"></div>
+  </section>
+
+  <!-- ✅ JavaScript to handle fetch -->
+  <script src="/js/view-byid.js"></script>
+
+</body>
+</html>
